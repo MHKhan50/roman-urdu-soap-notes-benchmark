@@ -15,7 +15,7 @@
 \small $^{2}$Physiotherapist, Glasgow, United Kingdom\\
 \small Correspondence: \href{mailto:muzammal@masmatixinnovations.co.uk}{muzammal@masmatixinnovations.co.uk}\\
 \small ORCID: M.\ Hussain \href{https://orcid.org/0009-0001-2570-5686}{0009-0001-2570-5686}, M.\ Khalid \href{https://orcid.org/0009-0004-3298-5876}{0009-0004-3298-5876}}
-\date{November 2026}
+\date{December 2026}
 
 \begin{document}
 \maketitle
@@ -64,6 +64,7 @@ For tool-using agents answering clinic questions in Roman Urdu with small local 
 \begin{table}[t]
 \centering
 \small
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llrrrrr}
 \toprule
 Model & Language & Missing (of 168) & \% (95\% CI) & Critical & Side missing (of 14) & Flagged (of 20)\\
@@ -73,7 +74,7 @@ Qwen2.5 3B & Roman Urdu & 50 & 29.8 (24.0--35.4) & 26 & 14 & 20\\
 Llama 3.1 8B & English & 1 & 0.6 (0.0--1.8) & 0 & 0 & 0\\
 Llama 3.1 8B & Roman Urdu & 16 & 9.5 (5.6--13.9) & 8 & 13 & 17\\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Omissions, side and gate results for 20 consultations per language.}
 \label{tab:main}
 \end{table}
@@ -120,6 +121,7 @@ The knee replacement case shows why this matters. After knee surgery a swollen c
 \begin{table}[t]
 \centering
 \small
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{lrrrrrrr}
 \toprule
 Check & Both yes & Check only & Panel only & Both no & Agreement & $\kappa$ & Precision / recall\\
@@ -129,7 +131,7 @@ Body region wrong or missing & 16 & 3 & 3 & 28 & 0.88 & 0.75 & 0.84 / 0.84\\
 Critical fact missing & 8 & 17 & 5 & 20 & 0.56 & 0.12 & 0.32 / 0.62\\
 Gate vs.\ any error & 38 & 1 & 4 & 7 & 0.90 & 0.68 & 0.97 / 0.90\\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \caption{Automatic checks against the clinician panel's consensus labels on 50 blinded notes (40 Roman Urdu, 10 English).}
 \label{tab:review}
 \end{table}

@@ -1,0 +1,87 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Artetxe et~al.(2023)Artetxe, Goswami, Bhosale, Fan, and
+  Zettlemoyer]{artetxe2023revisiting}
+Mikel Artetxe, Vedanuj Goswami, Shruti Bhosale, Angela Fan, and Luke
+  Zettlemoyer.
+\newblock Revisiting machine translation for cross-lingual classification.
+\newblock In \emph{Proceedings of the 2023 Conference on Empirical Methods in
+  Natural Language Processing}, pages 6489--6499, 2023.
+\newblock \doi{10.18653/v1/2023.emnlp-main.399}.
+
+\bibitem[Asgari et~al.(2025)Asgari, Monta{\~n}a-Brown, Dubois, Khalil, Balloch,
+  Au~Yeung, and Pimenta]{asgari2025framework}
+Elham Asgari, Nina Monta{\~n}a-Brown, Magda Dubois, Saleh Khalil, Jasmine
+  Balloch, Joshua Au~Yeung, and Dominic Pimenta.
+\newblock A framework to assess clinical safety and hallucination rates of
+  {LLMs} for medical text summarisation.
+\newblock \emph{npj Digital Medicine}, 8:\penalty0 274, 2025.
+\newblock \doi{10.1038/s41746-025-01670-7}.
+
+\bibitem[Cohen(1960)]{cohen1960kappa}
+Jacob Cohen.
+\newblock A coefficient of agreement for nominal scales.
+\newblock \emph{Educational and Psychological Measurement}, 20\penalty0
+  (1):\penalty0 37--46, 1960.
+\newblock \doi{10.1177/001316446002000104}.
+
+\bibitem[Efron(1979)]{efron1979bootstrap}
+Bradley Efron.
+\newblock Bootstrap methods: another look at the jackknife.
+\newblock \emph{The Annals of Statistics}, 7\penalty0 (1):\penalty0 1--26,
+  1979.
+
+\bibitem[Grattafiori et~al.(2024)]{grattafiori2024llama3}
+Aaron Grattafiori et~al.
+\newblock The {Llama} 3 herd of models.
+\newblock \emph{arXiv preprint arXiv:2407.21783}, 2024.
+
+\bibitem[Hussain and Khalid(2026)]{hussain2026react}
+Muzammal Hussain and Maryam Khalid.
+\newblock {Roman Urdu Input Costs Small Local ReAct Agents up to 35 Accuracy
+  Points: A Paired Benchmark on Clinic Questions}.
+\newblock Zenodo, 2026.
+\newblock URL \url{https://doi.org/10.5281/zenodo.24045043}.
+
+\bibitem[Khanuja et~al.(2020)Khanuja, Dandapat, Srinivasan, Sitaram, and
+  Choudhury]{khanuja2020gluecos}
+Simran Khanuja, Sandipan Dandapat, Anirudh Srinivasan, Sunayana Sitaram, and
+  Monojit Choudhury.
+\newblock {GLUECoS}: An evaluation benchmark for code-switched {NLP}.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, pages 3575--3585, 2020.
+\newblock \doi{10.18653/v1/2020.acl-main.329}.
+
+\bibitem[McNemar(1947)]{mcnemar1947}
+Quinn McNemar.
+\newblock Note on the sampling error of the difference between correlated
+  proportions or percentages.
+\newblock \emph{Psychometrika}, 12\penalty0 (2):\penalty0 153--157, 1947.
+
+\bibitem[{Qwen Team}(2024)]{qwen2025qwen25}
+{Qwen Team}.
+\newblock Qwen2.5 technical report.
+\newblock \emph{arXiv preprint arXiv:2412.15115}, 2024.
+
+\bibitem[Radford et~al.(2023)Radford, Kim, Xu, Brockman, McLeavey, and
+  Sutskever]{radford2023whisper}
+Alec Radford, Jong~Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, and
+  Ilya Sutskever.
+\newblock Robust speech recognition via large-scale weak supervision.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning}, 2023.
+
+\bibitem[Yim et~al.(2023)Yim, Fu, Ben~Abacha, Snider, Lin, and
+  Yetisgen]{yim2023acibench}
+Wen-wai Yim, Yujuan Fu, Asma Ben~Abacha, Neal Snider, Thomas Lin, and Meliha
+  Yetisgen.
+\newblock {ACI-BENCH}: a novel ambient clinical intelligence dataset for
+  benchmarking automatic visit note generation.
+\newblock \emph{arXiv preprint arXiv:2306.02022}, 2023.
+
+\end{thebibliography}
