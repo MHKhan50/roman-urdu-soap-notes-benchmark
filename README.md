@@ -19,6 +19,12 @@ This repository holds the data, code, results and paper for that question: 20 fi
 
 Against the physiotherapist panel (50 blinded notes), the side check agreed with Cohen's kappa 0.88 and the body-region check with 0.75; the keyword check for critical facts did not agree (kappa 0.12). The panel found an invented or wrong detail in 35 of the 40 Roman Urdu notes.
 
+![Facts missing from SOAP notes by input language](roman-urdu-soap-paper/figures/facts_missing_by_language.png)
+
+![Omissions and hallucinations](clinical-note-hallucination/results/omissions_hallucinations.png)
+
+![Translate-then-draft against direct drafting](translate-then-draft/results/translate_vs_direct.png)
+
 ## Layout
 
 | Folder | What it is |
