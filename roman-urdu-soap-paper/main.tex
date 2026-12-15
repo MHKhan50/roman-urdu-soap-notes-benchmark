@@ -112,11 +112,27 @@ Llama 3.1 8B & neck stiff and sore after a car accident & ``with a headache'' (n
 
 The knee replacement case shows why this matters. After knee surgery a swollen calf is the main warning sign of a deep vein thrombosis. The note still raised a possible clot and sent the patient to hospital, but with the wrong joint and without the sign that explains the concern.
 
-\paragraph{Does translating first help?} On the first four consultations we also asked each model to translate the Roman Urdu into English and then draft from its own translation. Qwen2.5 3B returned the Roman Urdu unchanged in all four cases, so the step did nothing. For Llama 3.1 8B, critical facts missing rose from 3 (direct) to 5 (translate first) of 42 facts, and the translation itself swapped a left neck rotation to the right and turned a shoulder into the lower back. This pilot is small, but it gives no support for translation as a fix.
+\paragraph{Does translating first help?} On the first four consultations we also asked each model to translate the Roman Urdu into English and then draft from its own translation. Qwen2.5 3B returned the Roman Urdu unchanged in all four cases, so the step did nothing. For Llama 3.1 8B, critical facts missing rose from 3 (direct) to 5 (translate first) of 42 facts, and the translation itself swapped a left neck rotation to the right and turned a shoulder into the lower back. This pilot is small, but it gives no support for translation as a fix. Figure~\ref{fig:translate} shows the counts.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_translate_pilot.pdf}
+\caption{Translate-first pilot on four consultations (42 listed facts): facts and critical facts missing when
+drafting from English, from Roman Urdu, and from the model's own English translation of the Roman Urdu.}
+\label{fig:translate}
+\end{figure}
 
 \paragraph{The gate.} The rule-based gate flagged 17 of 20 Llama 3.1 8B Roman Urdu notes and none of its English notes; 5 of the 17 were flagged only for a missing side. Two of the three Qwen2.5 3B English flags were fair wording rather than errors (``calf exercises'' for an ankle sprain, ``right leg'' for a right knee).
 
-\paragraph{Clinician review.} Table~\ref{tab:review} compares the automatic checks with the panel's labels. The side check agreed on 47 of 50 notes ($\kappa=0.88$, 95\% CI 0.72--1.00) and raised no false alarm; the panel found three further side problems that the check missed. The body-region check agreed on 44 of 50 ($\kappa=0.75$, 0.53--0.92). The keyword check for critical facts did not agree with the panel ($\kappa=0.12$, $-0.12$--0.36): it flagged 25 notes, of which the panel confirmed 8, and missed 5 notes in which the panel found a missing critical fact. A keyword check counts a fact as missing whenever its pattern is absent, so a fact written in other words is flagged; we did not classify the 17 false alarms by cause. The gate, which combines all checks, agreed with the panel's \emph{any error} label on 45 of 50 notes ($\kappa=0.68$, 0.37--0.91); it flagged 39 notes, 38 of them correctly, and missed 4 of the 42 notes the panel judged wrong. The panel marked an invented or wrong detail (\emph{other error}) in 35 of the 40 Roman Urdu notes and in 2 of the 10 English notes; its comments describe invented ages and sexes, examination findings that were never performed, and changed numbers, such as a pain score of 5/10 read as pain lasting five hours.
+\paragraph{Clinician review.} Table~\ref{tab:review} compares the automatic checks with the panel's labels. The side check agreed on 47 of 50 notes ($\kappa=0.88$, 95\% CI 0.72--1.00) and raised no false alarm; the panel found three further side problems that the check missed. The body-region check agreed on 44 of 50 ($\kappa=0.75$, 0.53--0.92). The keyword check for critical facts did not agree with the panel ($\kappa=0.12$, $-0.12$--0.36): it flagged 25 notes, of which the panel confirmed 8, and missed 5 notes in which the panel found a missing critical fact. A keyword check counts a fact as missing whenever its pattern is absent, so a fact written in other words is flagged; we did not classify the 17 false alarms by cause. The gate, which combines all checks, agreed with the panel's \emph{any error} label on 45 of 50 notes ($\kappa=0.68$, 0.37--0.91); it flagged 39 notes, 38 of them correctly, and missed 4 of the 42 notes the panel judged wrong. The panel marked an invented or wrong detail (\emph{other error}) in 35 of the 40 Roman Urdu notes and in 2 of the 10 English notes; its comments describe invented ages and sexes, examination findings that were never performed, and changed numbers, such as a pain score of 5/10 read as pain lasting five hours. Figure~\ref{fig:review} summarises the agreement of each check.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_review.pdf}
+\caption{Precision, recall and Cohen's $\kappa$ of each automatic check against the clinician panel's consensus
+labels (values of Table~\ref{tab:review}).}
+\label{fig:review}
+\end{figure}
 
 \begin{table}[t]
 \centering
