@@ -1,6 +1,7 @@
 # Roman Urdu SOAP Notes Benchmark
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24339413.svg)](https://doi.org/10.5281/zenodo.24339413)
+[![tests](https://github.com/MHKhan50/roman-urdu-soap-notes-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/roman-urdu-soap-notes-benchmark/actions/workflows/tests.yml)
 
 Do small language models that run on a clinic's own computer write English physiotherapy SOAP notes from **Roman Urdu** consultations as safely as from English ones?
 
