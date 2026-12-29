@@ -45,6 +45,14 @@ cd roman-urdu-soap-benchmark && python3 -m pytest -q
 
 All consultations are fictional and written for this study. No patient data were used. The physiotherapists reviewed only fictional consultations and model-written notes.
 
+## Limitations
+
+- The consultations are fictional, written by one person, and short; real consultations are longer, noisier and come through speech recognition, which adds its own errors.
+- Each model ran once at temperature 0.
+- The checks are keyword based: a fact in unexpected words counts as missing, and a fact stated wrongly can still count as present.
+- The clinical review covered 50 of the 80 notes with one consensus label per item, so agreement between clinicians was not measured, and the lead reviewer is a co-author.
+- Invented details were labelled only as a yes/no per note, not sentence by sentence. Roman Urdu spelling varies between speakers.
+
 ## Citation
 
 ```bibtex
