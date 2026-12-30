@@ -53,6 +53,11 @@ All consultations are fictional and written for this study. No patient data were
 - The clinical review covered 50 of the 80 notes with one consensus label per item, so agreement between clinicians was not measured, and the lead reviewer is a co-author.
 - Invented details were labelled only as a yes/no per note, not sentence by sentence. Roman Urdu spelling varies between speakers.
 
+## Datasets, models and demos
+
+- Dataset (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/roman-urdu-physio-consultations-and-soap-notes>
+- Dataset (Hugging Face): <https://huggingface.co/datasets/MHkhan50/roman-urdu-physio-soap-notes>
+
 ## Citation
 
 ```bibtex
